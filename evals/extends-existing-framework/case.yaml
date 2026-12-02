@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: extends-existing-framework
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  New comments tests added inside the existing project using its ApiHelper / api fixture / expect_status
+  conventions (no parallel second framework scaffolded), covering list, postId filter, get-one,
+  schema/fields, and negatives, with the whole suite run and results reported.

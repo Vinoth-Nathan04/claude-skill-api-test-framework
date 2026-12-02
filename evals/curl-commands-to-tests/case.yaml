@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: curl-commands-to-tests
+expected_outcome: |
+  A todo-tests/ pytest suite translating each curl call into tests through a client/service layer,
+  with a Todo schema model, filter checks, negative cases (e.g. missing todo -> 404), readable assertions,
+  and the suite actually executed with real pass/fail counts reported. Notes that jsonplaceholder does
+  not persist writes.

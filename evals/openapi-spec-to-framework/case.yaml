@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: openapi-spec-to-framework
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A bookstore-api-tests/ project with a layered pytest + requests framework: config from env vars,
+  a client that sends the X-Bookstore-Key header, a books service class, a Book contract model,
+  a payload factory, tests covering list/get/create/patch/delete including negatives (404, 409, 422, 401),
+  a mocked suite that runs without network and passes, a CI workflow, and an honest summary that the
+  real API was not exercised.

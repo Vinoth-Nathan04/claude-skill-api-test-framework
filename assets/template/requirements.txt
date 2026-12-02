@@ -1,0 +1,9 @@
+requests>=2.31
+pytest>=8.0
+pytest-html>=4.1
+pytest-xdist>=3.5
+python-dotenv>=1.0
+pydantic[email]>=2.5
+jsonschema>=4.20
+faker>=24.0
+responses>=0.25
